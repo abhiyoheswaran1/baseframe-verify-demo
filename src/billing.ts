@@ -27,3 +27,19 @@ export function formatUsd(cents: number): string {
   const rem = String(abs % 100).padStart(2, "0");
   return `${sign}$${dollars}.${rem}`;
 }
+
+/**
+ * Apply a percentage annual billing discount to a monthly total in cents.
+ */
+export function applyAnnualDiscount(
+  monthlyCents: number,
+  discountPercent: number,
+): number {
+  if (!Number.isInteger(monthlyCents) || monthlyCents < 0) {
+    throw new RangeError("monthlyCents must be a non-negative integer");
+  }
+  if (discountPercent < 0 || discountPercent > 100) {
+    throw new RangeError("discountPercent must be between 0 and 100");
+  }
+  return Math.round(monthlyCents * 12 * (1 - discountPercent / 100));
+}

@@ -1,0 +1,330 @@
+{
+  "id": "af-20261223-211322-add-annual-billing-discount-helper-with-verified-proof",
+  "task": {
+    "title": "Add annual billing discount helper with verified proof"
+  },
+  "startedAt": "2026-12-23T21:13:22.538Z",
+  "repoRoot": "/Users/abhi/.gemini/antigravity-cli/brain/0ce79f09-86ae-46c0-a94e-47dfba5f7209/scratch/baseframe-verify-demo",
+  "git": {
+    "branch": "demo/passing-with-passport",
+    "commit": "86655d4",
+    "dirty": true,
+    "changedFiles": [
+      ".agentflight/.gitignore",
+      ".agentflight/config.json"
+    ]
+  },
+  "packageManager": "npm",
+  "verificationCommands": [
+    "npm run typecheck",
+    "npm run lint",
+    "npm test"
+  ],
+  "verificationRuns": [
+    {
+      "command": "npm run typecheck",
+      "startedAt": "2026-12-23T21:13:22.825Z",
+      "finishedAt": "2026-12-23T21:13:23.467Z",
+      "durationMs": 642,
+      "exitCode": 0,
+      "status": "passed",
+      "stdoutPath": ".agentflight/evidence/af-20261223-211322-add-annual-billing-discount-helper-with-verified-proof/verification-1.stdout.txt",
+      "stderrPath": ".agentflight/evidence/af-20261223-211322-add-annual-billing-discount-helper-with-verified-proof/verification-1.stderr.txt",
+      "outputExcerpt": "\n> baseframe-verify-demo@1.0.0 typecheck\n> tsc --noEmit",
+      "proofSnapshot": {
+        "schemaVersion": 1,
+        "capturedAt": "2026-12-23T21:13:23.467Z",
+        "gitCommit": "86655d4",
+        "source": "git_status",
+        "changedFiles": [
+          ".agentflight/.gitignore",
+          ".agentflight/config.json",
+          "src/billing.ts",
+          "test/billing.test.ts"
+        ],
+        "hashAlgorithm": "sha256",
+        "files": [
+          {
+            "path": ".agentflight/.gitignore",
+            "state": "present",
+            "size": 42,
+            "sha256": "696c15c4665396db2f2922e2344cbfd881784b999096107f45402f9ef1284338"
+          },
+          {
+            "path": ".agentflight/config.json",
+            "state": "present",
+            "size": 4758,
+            "sha256": "f9915d196b40a57fab84249c4e0a297969fcba0332381bd338427234357b8ca8"
+          },
+          {
+            "path": "src/billing.ts",
+            "state": "present",
+            "size": 1394,
+            "sha256": "0dc7ac5a909a58096a9bef832ff2bf6d3f1b4022475dff51450af02212a516a2"
+          },
+          {
+            "path": "test/billing.test.ts",
+            "state": "present",
+            "size": 692,
+            "sha256": "76771e0300c48409ec7092ab1ec345bcdf079e4cb2497a9c50f747a93d8706c2"
+          }
+        ],
+        "fingerprintHash": "347e5c017566e5efc53b841af991d09d8ac6ab2861b38d40e49b3cdee6424e2d"
+      }
+    },
+    {
+      "command": "npm run lint",
+      "startedAt": "2026-12-23T21:13:23.500Z",
+      "finishedAt": "2026-12-23T21:13:23.720Z",
+      "durationMs": 220,
+      "exitCode": 0,
+      "status": "passed",
+      "stdoutPath": ".agentflight/evidence/af-20261223-211322-add-annual-billing-discount-helper-with-verified-proof/verification-2.stdout.txt",
+      "stderrPath": ".agentflight/evidence/af-20261223-211322-add-annual-billing-discount-helper-with-verified-proof/verification-2.stderr.txt",
+      "outputExcerpt": "\n> baseframe-verify-demo@1.0.0 lint\n> biome check .\n\nChecked 5 files in 2ms. No fixes applied.",
+      "proofSnapshot": {
+        "schemaVersion": 1,
+        "capturedAt": "2026-12-23T21:13:23.720Z",
+        "gitCommit": "86655d4",
+        "source": "git_status",
+        "changedFiles": [
+          ".agentflight/.gitignore",
+          ".agentflight/config.json",
+          "src/billing.ts",
+          "test/billing.test.ts"
+        ],
+        "hashAlgorithm": "sha256",
+        "files": [
+          {
+            "path": ".agentflight/.gitignore",
+            "state": "present",
+            "size": 42,
+            "sha256": "696c15c4665396db2f2922e2344cbfd881784b999096107f45402f9ef1284338"
+          },
+          {
+            "path": ".agentflight/config.json",
+            "state": "present",
+            "size": 4758,
+            "sha256": "f9915d196b40a57fab84249c4e0a297969fcba0332381bd338427234357b8ca8"
+          },
+          {
+            "path": "src/billing.ts",
+            "state": "present",
+            "size": 1394,
+            "sha256": "0dc7ac5a909a58096a9bef832ff2bf6d3f1b4022475dff51450af02212a516a2"
+          },
+          {
+            "path": "test/billing.test.ts",
+            "state": "present",
+            "size": 692,
+            "sha256": "76771e0300c48409ec7092ab1ec345bcdf079e4cb2497a9c50f747a93d8706c2"
+          }
+        ],
+        "fingerprintHash": "347e5c017566e5efc53b841af991d09d8ac6ab2861b38d40e49b3cdee6424e2d"
+      }
+    },
+    {
+      "command": "npm test",
+      "startedAt": "2026-12-23T21:13:23.740Z",
+      "finishedAt": "2026-12-23T21:13:24.839Z",
+      "durationMs": 1099,
+      "exitCode": 0,
+      "status": "passed",
+      "stdoutPath": ".agentflight/evidence/af-20261223-211322-add-annual-billing-discount-helper-with-verified-proof/verification-3.stdout.txt",
+      "stderrPath": ".agentflight/evidence/af-20261223-211322-add-annual-billing-discount-helper-with-verified-proof/verification-3.stderr.txt",
+      "outputExcerpt": "\n> baseframe-verify-demo@1.0.0 test\n> vitest run\n\n\n RUN  v3.2.7 /Users/abhi/.gemini/antigravity-cli/brain/0ce79f09-86ae-46c0-a94e-47dfba5f7209/scratch/baseframe-verify-demo\n\n ✓ test/billing.test.ts (4 tests) 2ms\n\n Test Files  1 passed (1)\n      Tests  4 passed (4)\n   Start at  22:13:24\n   Duration  505ms (transform 75ms, setup 0ms, collect 70ms, tests 2ms, environment 0ms, prepare 47ms)",
+      "proofSnapshot": {
+        "schemaVersion": 1,
+        "capturedAt": "2026-12-23T21:13:24.839Z",
+        "gitCommit": "86655d4",
+        "source": "git_status",
+        "changedFiles": [
+          ".agentflight/.gitignore",
+          ".agentflight/config.json",
+          "src/billing.ts",
+          "test/billing.test.ts"
+        ],
+        "hashAlgorithm": "sha256",
+        "files": [
+          {
+            "path": ".agentflight/.gitignore",
+            "state": "present",
+            "size": 42,
+            "sha256": "696c15c4665396db2f2922e2344cbfd881784b999096107f45402f9ef1284338"
+          },
+          {
+            "path": ".agentflight/config.json",
+            "state": "present",
+            "size": 4758,
+            "sha256": "f9915d196b40a57fab84249c4e0a297969fcba0332381bd338427234357b8ca8"
+          },
+          {
+            "path": "src/billing.ts",
+            "state": "present",
+            "size": 1394,
+            "sha256": "0dc7ac5a909a58096a9bef832ff2bf6d3f1b4022475dff51450af02212a516a2"
+          },
+          {
+            "path": "test/billing.test.ts",
+            "state": "present",
+            "size": 692,
+            "sha256": "76771e0300c48409ec7092ab1ec345bcdf079e4cb2497a9c50f747a93d8706c2"
+          }
+        ],
+        "fingerprintHash": "347e5c017566e5efc53b841af991d09d8ac6ab2861b38d40e49b3cdee6424e2d"
+      }
+    }
+  ],
+  "events": [
+    {
+      "id": "evt-20261223-211322-session-started-001",
+      "type": "session_started",
+      "timestamp": "2026-12-23T21:13:22.538Z",
+      "title": "Session started",
+      "metadata": {
+        "git": {
+          "branch": "demo/passing-with-passport",
+          "commit": "86655d4",
+          "dirty": true,
+          "changedFiles": [
+            ".agentflight/.gitignore",
+            ".agentflight/config.json"
+          ]
+        },
+        "packageManager": "npm"
+      }
+    },
+    {
+      "id": "evt-20261223-211322-verification-started-002",
+      "type": "verification_started",
+      "timestamp": "2026-12-23T21:13:22.820Z",
+      "title": "Verification started",
+      "metadata": {
+        "command": "npm run typecheck"
+      }
+    },
+    {
+      "id": "evt-20261223-211323-verification-passed-003",
+      "type": "verification_passed",
+      "timestamp": "2026-12-23T21:13:23.467Z",
+      "title": "Verification passed",
+      "metadata": {
+        "command": "npm run typecheck",
+        "exitCode": 0,
+        "stdoutPath": ".agentflight/evidence/af-20261223-211322-add-annual-billing-discount-helper-with-verified-proof/verification-1.stdout.txt",
+        "stderrPath": ".agentflight/evidence/af-20261223-211322-add-annual-billing-discount-helper-with-verified-proof/verification-1.stderr.txt"
+      }
+    },
+    {
+      "id": "evt-20261223-211323-verification-started-004",
+      "type": "verification_started",
+      "timestamp": "2026-12-23T21:13:23.498Z",
+      "title": "Verification started",
+      "metadata": {
+        "command": "npm run lint"
+      }
+    },
+    {
+      "id": "evt-20261223-211323-verification-passed-005",
+      "type": "verification_passed",
+      "timestamp": "2026-12-23T21:13:23.720Z",
+      "title": "Verification passed",
+      "metadata": {
+        "command": "npm run lint",
+        "exitCode": 0,
+        "stdoutPath": ".agentflight/evidence/af-20261223-211322-add-annual-billing-discount-helper-with-verified-proof/verification-2.stdout.txt",
+        "stderrPath": ".agentflight/evidence/af-20261223-211322-add-annual-billing-discount-helper-with-verified-proof/verification-2.stderr.txt"
+      }
+    },
+    {
+      "id": "evt-20261223-211323-verification-started-006",
+      "type": "verification_started",
+      "timestamp": "2026-12-23T21:13:23.739Z",
+      "title": "Verification started",
+      "metadata": {
+        "command": "npm test"
+      }
+    },
+    {
+      "id": "evt-20261223-211324-verification-passed-007",
+      "type": "verification_passed",
+      "timestamp": "2026-12-23T21:13:24.839Z",
+      "title": "Verification passed",
+      "metadata": {
+        "command": "npm test",
+        "exitCode": 0,
+        "stdoutPath": ".agentflight/evidence/af-20261223-211322-add-annual-billing-discount-helper-with-verified-proof/verification-3.stdout.txt",
+        "stderrPath": ".agentflight/evidence/af-20261223-211322-add-annual-billing-discount-helper-with-verified-proof/verification-3.stderr.txt"
+      }
+    },
+    {
+      "id": "evt-20261223-211324-report-generated-008",
+      "type": "report_generated",
+      "timestamp": "2026-12-23T21:13:24.980Z",
+      "title": "Report generated",
+      "metadata": {
+        "path": ".agentflight/reports/af-20261223-211322-add-annual-billing-discount-helper-with-verified-proof-proof.md",
+        "readiness": {
+          "state": "ready_for_review",
+          "label": "Ready for review",
+          "riskLevel": "high",
+          "changedFiles": 4,
+          "verificationPassed": 3,
+          "verificationFailed": 0
+        }
+      }
+    },
+    {
+      "id": "evt-20261223-211324-replay-generated-009",
+      "type": "replay_generated",
+      "timestamp": "2026-12-23T21:13:24.980Z",
+      "title": "Replay generated",
+      "metadata": {
+        "path": ".agentflight/reports/af-20261223-211322-add-annual-billing-discount-helper-with-verified-proof-replay.html",
+        "readiness": {
+          "state": "ready_for_review",
+          "label": "Ready for review",
+          "riskLevel": "high",
+          "changedFiles": 4,
+          "verificationPassed": 3,
+          "verificationFailed": 0
+        }
+      }
+    },
+    {
+      "id": "evt-20261223-211324-resume-generated-010",
+      "type": "resume_generated",
+      "timestamp": "2026-12-23T21:13:24.980Z",
+      "title": "Resume prompt generated",
+      "metadata": {
+        "path": ".agentflight/current/resume-prompt.md"
+      }
+    },
+    {
+      "id": "evt-20261223-211324-review-passport-generated-011",
+      "type": "review_passport_generated",
+      "timestamp": "2026-12-23T21:13:24.980Z",
+      "title": "Review Passport generated",
+      "metadata": {
+        "path": ".agentflight/reports/af-20261223-211322-add-annual-billing-discount-helper-with-verified-proof-review-passport.json",
+        "markdownPath": ".agentflight/reports/af-20261223-211322-add-annual-billing-discount-helper-with-verified-proof-review-passport.md",
+        "readiness": "ready_for_review"
+      }
+    }
+  ],
+  "tools": {
+    "projscan": {
+      "available": true,
+      "version": "5.0.3",
+      "summary": "ProjScan available for repo intelligence and risk analysis.",
+      "warnings": []
+    },
+    "agentloopkit": {
+      "available": true,
+      "version": "1.2.0",
+      "summary": "No active AgentLoopKit task linked.",
+      "taskLinked": false,
+      "warnings": []
+    }
+  }
+}

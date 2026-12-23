@@ -1,0 +1,180 @@
+{
+  "version": 1,
+  "projectName": "baseframe-verify-demo",
+  "createdAt": "2026-12-23T21:13:20.736Z",
+  "engines": {
+    "projscan": {
+      "enabled": true,
+      "mode": "npx"
+    },
+    "agentloopkit": {
+      "enabled": true,
+      "mode": "npx"
+    }
+  },
+  "verification": {
+    "commands": [
+      "npm run typecheck",
+      "npm run lint",
+      "npm test"
+    ],
+    "profiles": {}
+  },
+  "changedFileFilters": {
+    "ignore": []
+  },
+  "projectReviewContract": {
+    "enabled": true,
+    "rules": [
+      {
+        "id": "missing-auth-test-proof",
+        "label": "Sensitive auth, payment, or security review",
+        "categories": [
+          "auth",
+          "billing/payments",
+          "security/secrets"
+        ],
+        "requiredProof": [
+          "test"
+        ],
+        "manualReview": [
+          "Review session, permission, identity, payment, or credential boundaries manually."
+        ],
+        "severity": "blocking",
+        "message": "Sensitive auth, payment, or security files changed without passing test evidence."
+      },
+      {
+        "id": "missing-database-test-proof",
+        "label": "Database migration review",
+        "categories": [
+          "database/migrations"
+        ],
+        "requiredProof": [
+          "test",
+          "build"
+        ],
+        "manualReview": [
+          "Review migration safety, data impact, and rollback assumptions manually."
+        ],
+        "severity": "blocking",
+        "message": "Database schema or migration files changed without passing test or build evidence."
+      },
+      {
+        "id": "missing-backend-proof",
+        "label": "Backend/API review",
+        "categories": [
+          "backend/api"
+        ],
+        "requiredProof": [
+          "test",
+          "build"
+        ],
+        "manualReview": [
+          "Review request handling, validation, and public API behavior manually."
+        ],
+        "severity": "warning",
+        "message": "Backend/API files changed without passing test or build evidence."
+      },
+      {
+        "id": "missing-dependency-proof",
+        "label": "Dependency review",
+        "categories": [
+          "dependencies"
+        ],
+        "requiredProof": [
+          "install",
+          "build",
+          "typecheck",
+          "test"
+        ],
+        "manualReview": [
+          "Review package and lockfile changes manually."
+        ],
+        "severity": "warning",
+        "message": "Dependency files changed without install, build, typecheck, or test evidence."
+      },
+      {
+        "id": "missing-config-proof",
+        "label": "Configuration and CI review",
+        "categories": [
+          "config"
+        ],
+        "requiredProof": [
+          "lint",
+          "typecheck",
+          "build"
+        ],
+        "manualReview": [
+          "Review build, CI, and runtime configuration impact manually."
+        ],
+        "severity": "warning",
+        "message": "Config or CI files changed without lint, typecheck, or build evidence."
+      },
+      {
+        "id": "missing-frontend-build-proof",
+        "label": "Frontend behavior review",
+        "categories": [
+          "frontend"
+        ],
+        "requiredProof": [
+          "build",
+          "test"
+        ],
+        "severity": "warning",
+        "message": "Frontend files changed without passing build or test evidence."
+      },
+      {
+        "id": "missing-source-proof",
+        "label": "Source behavior review",
+        "categories": [
+          "source"
+        ],
+        "requiredProof": [
+          "test",
+          "typecheck",
+          "build"
+        ],
+        "severity": "warning",
+        "message": "Source files changed without passing typecheck, test, or build evidence."
+      },
+      {
+        "id": "missing-test-suite-proof",
+        "label": "Test suite review",
+        "categories": [
+          "tests"
+        ],
+        "requiredProof": [
+          "test"
+        ],
+        "severity": "warning",
+        "message": "Test files changed without passing test evidence."
+      },
+      {
+        "id": "docs-manual-review",
+        "label": "Documentation review",
+        "categories": [
+          "docs"
+        ],
+        "manualReview": [
+          "Review documentation accuracy and scope manually."
+        ],
+        "severity": "info"
+      },
+      {
+        "id": "agentflight-config-manual-review",
+        "label": "AgentFlight config review",
+        "categories": [
+          "agentflight/config"
+        ],
+        "manualReview": [
+          "Review AgentFlight session defaults, verification commands, and changed-file filters manually."
+        ],
+        "severity": "info"
+      }
+    ]
+  },
+  "privacy": {
+    "localOnly": true,
+    "telemetry": false
+  }
+}
