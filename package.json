@@ -1,0 +1,17 @@
+{
+  "name": "baseframe-verify-demo",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Demo repository showing the Baseframe Verify merge-gate GitHub Action blocking an unproven PR and passing a verified PR with a Review Passport.",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "lint": "biome check ."
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^1.9.4",
+    "typescript": "^5.8.3",
+    "vitest": "^3.1.3"
+  }
+}
