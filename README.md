@@ -9,8 +9,8 @@ Every pull request runs:
 
 ## Demo Pull Requests
 
-- **Blocked PR:** Opens a code change with no AgentFlight verification proof or Review Passport — the merge gate fails.
-- **Passing PR:** Opens a code change backed by `agentflight start` -> `agentflight verify` -> `agentflight finish` and passing tests — the merge gate passes and uploads the Review Passport artifact.
+- **[Blocked PR (#1)](https://github.com/abhiyoheswaran1/baseframe-verify-demo/pull/1)** ([workflow run](https://github.com/abhiyoheswaran1/baseframe-verify-demo/actions/runs/51440329345)): Opens a code change whose tests, typecheck, and lint pass (`veris verify --github` reports `Verified`), but with no AgentFlight verification proof or Review Passport — the merge gate fails.
+- **[Passing PR (#2)](https://github.com/abhiyoheswaran1/baseframe-verify-demo/pull/2)** ([workflow run](https://github.com/abhiyoheswaran1/baseframe-verify-demo/actions/runs/51440330349)): Opens the same change backed by `agentflight start` -> `agentflight verify` -> `agentflight finish` and passing tests — the merge gate passes and uploads the `baseframe-review-passport` workflow artifact.
 
 ## Using this across multiple repositories?
 
